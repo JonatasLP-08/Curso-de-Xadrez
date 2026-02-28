@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Método Do Básico ao Avançado | Jônatas Lopes Pinto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+        body { background: #0a0a0a; color: #fff; }
+
+        header {
+            position: fixed; width: 100%; top: 0; left: 0;
+            background: rgba(0,0,0,0.9);
+            padding: 15px 10%; display: flex; justify-content: space-between; align-items: center;
+            z-index: 1000; border-bottom: 1px solid #222;
+        }
+
+        header h2 { font-size: 1.2rem; font-weight: 600; color: gold; }
+        header span { font-size: 0.9rem; color: #aaa; }
+
+        .hero {
+            height: 100vh;
+            background: url('Foto JEMs.jpeg') center 35% / cover no-repeat;
+            display: flex; align-items: center; justify-content: center; text-align: center;
+            position: relative; padding: 0 20px;
+        }
+
+
+
+        .hero::before {
+            content: ""; position: absolute; top:0; left:0; width:100%; height:100%;
+            background: rgba(0,0,0,0.80);
+        }
+
+        .hero-content { position: relative; max-width: 800px; animation: fadeUp 1s ease; }
+        .hero h1 { font-size: 3rem; font-weight: 700; }
+        .hero span { color: gold; }
+        .hero h3 { margin-top: 15px; color: #ccc; }
+        .hero p { margin-top: 20px; color: #bbb; }
+
+        .btn {
+            display: inline-block; margin-top: 30px; padding: 14px 30px;
+            border-radius: 50px; background: gold; color: #000;
+            font-weight: 600; text-decoration: none; transition: 0.3s;
+        }
+        .btn:hover { transform: scale(1.05); }
+
+        section { padding: 100px 10%; }
+
+        .benefits { text-align: center; }
+        .benefits h2 { font-size: 2.2rem; margin-bottom: 40px; }
+
+        .benefits-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px;
+        }
+
+        .benefit {
+            background: #141414; padding: 25px; border-radius: 15px;
+            transition: 0.3s;
+        }
+        .benefit:hover { transform: translateY(-8px); }
+
+        .plans { text-align: center; }
+        .plans h2 { font-size: 2.2rem; margin-bottom: 40px; }
+
+        .plans-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; margin-bottom: 40px;
+        }
+
+        .card {
+            background: #141414; padding: 30px; border-radius: 20px;
+            transition: 0.3s; border: 1px solid #222;
+            position: relative; overflow: hidden;
+        }
+
+        .card:hover { transform: translateY(-10px); }
+
+        .price { font-size: 2rem; color: gold; margin: 15px 0; }
+        .features { list-style: none; margin-bottom: 20px; color: #bbb; }
+
+        .highlight::before {
+            content: "";
+            position: absolute;
+            top: 0; left: -100%; width: 100%; height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255,215,0,0.3), transparent);
+            animation: brilho 4s infinite;
+        }
+
+        @keyframes brilho {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .trio { border: 2px solid gold; transform: scale(1.05); }
+        .duplo { border: 1.5px solid #c9a227; }
+        .individual { border: 1px solid #555; }
+
+        .premium-horizontal {
+            background: linear-gradient(90deg, #141414, #1f1f1f);
+            padding: 40px; border-radius: 20px;
+            border: 2px solid gold;
+            display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+            gap: 20px; position: relative; overflow: hidden;
+        }
+
+        .premium-horizontal::before {
+            content: "";
+            position: absolute;
+            top: 0; left: -100%; width: 100%; height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255,215,0,0.4), transparent);
+            animation: brilho 3s infinite;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer { text-align: center; padding: 40px; color: #777; }
+
+        @media(max-width:768px){
+            .premium-horizontal{ flex-direction: column; text-align:center; }
+        }
+
+        @media(max-width:768px){
+            .hero h1{
+                font-size: 2rem;
+            }
+
+            .hero h3{
+                font-size: 1rem;
+            }
+
+            .hero p{
+                font-size: 0.9rem;
+            }
+}
+        
+    </style>
+</head>
+<body>
+
+<header>
+    <div>
+        <h2>Jônatas Lopes Pinto</h2>
+        <span>Método Do Básico ao Avançado</span>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Domine o Xadrez do <span>Básico ao Avançado</span></h1>
+        <h3>Instrutor: Jônatas Lopes Pinto</h3>
+        <p>Aprenda estratégia, desenvolva seu raciocínio e torne-se um jogador preparado para competir.</p>
+        <a href="#planos" class="btn">Ver Planos</a>
+    </div>
+</section>
+
+<section class="benefits">
+    <h2>O que você vai aprender</h2>
+    <div class="benefits-grid">
+        <div class="benefit">♟ Xadrez básico</div>
+        <div class="benefit">📊 Análise de partida</div>
+        <div class="benefit">🎯 Estratégia e tática</div>
+        <div class="benefit">🏆 Preparação para torneios</div>
+        <div class="benefit">📈 Evolução contínua</div>
+        <div class="benefit">🌐 Torneios online e presenciais</div>
+        <div class="benefit">🧠 Aulas personalizadas</div>
+        <div class="benefit">💬 Grupo de alunos no WhatsApp</div>
+    </div>
+</section>
+
+<section class="plans" id="planos">
+    <h2>Escolha seu Plano</h2>
+
+    <div class="plans-grid">
+
+        <div class="card trio highlight">
+            <h3>Plano Trio</h3>
+            <div class="price">R$ 59,99</div>
+            <ul class="features">
+                <li>-3 ou mais Alunos-</li>
+                </li>R$ 59,50 por pessoa</li>
+            </ul>
+            <a href="https://wa.me/5599984741410" class="btn">Entrar em Contato</a>
+        </div>
+
+        <div class="card duplo highlight">
+            <h3>Plano Duplo</h3>
+            <div class="price">R$ 74,50</div>
+            <ul class="features">
+                <li>-2 ou mais Alunos-</li>
+                <li>R$ 74,50 por pessoa</li>
+            </ul>
+            <a href="https://wa.me/5599984741410" class="btn">Entrar em Contato</a>
+        </div>
+
+        <div class="card individual highlight">
+            <h3>Plano Individual</h3>
+            <div class="price">R$ 81,50</div>
+            <ul class="features">
+                <li>Para quem deseja entrar sozinho</li>
+            </ul>
+            <a href="https://wa.me/5599984741410" class="btn">Entrar em Contato</a>
+        </div>
+    </div>
+
+    <div class="premium-horizontal">
+        <div>
+            <h3>Plano Premium — Grupo Fechado</h3>
+            <p><strong>Grupo fechado com até 5 alunos.</strong></p>
+            <p>Treinamento totalmente personalizado de acordo com suas dificuldades.</p>
+            <p style="margin-top:10px; color:#bbb;">Investimento: <strong style="color:gold;">R$ 131,00</strong>/mês</p>
+        </div>
+        <a href="https://wa.me/5599984741410" class="btn">Quero entrar no Premium</a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Jônatas Lopes Pinto | Método de Xadrez
+</footer>
+
+</body>
+</html>
